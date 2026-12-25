@@ -1,5 +1,7 @@
 # mcp-ai-slop-checker
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-parweb-mcp-ai-slop-checker-0324d2ce/badge.svg)](https://www.tensorblock.co/mcp/servers/github-parweb-mcp-ai-slop-checker-0324d2ce)
+
 An MCP server that tells your model when its own writing sounds like AI.
 
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.parweb%2Fai--slop--checker-0b7285)](https://registry.modelcontextprotocol.io/v0/servers?search=ai-slop-checker)
